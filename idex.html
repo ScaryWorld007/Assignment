@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Complete Solar System</title>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  </head>
+
+  <body>
+    <a-scene background="color: #000">
+
+      <!-- STAR BACKGROUND -->
+      <a-sky color="#000"></a-sky>
+
+      <!-- Simple Stars -->
+      <a-entity>
+        <a-sphere position="-120 60 -150" radius="0.25" color="#fff"></a-sphere>
+        <a-sphere position="90 -30 -140" radius="0.2" color="#fff"></a-sphere>
+        <a-sphere position="-60 80 -160" radius="0.3" color="#fff"></a-sphere>
+        <a-sphere position="140 20 -170" radius="0.2" color="#fff"></a-sphere>
+        <a-sphere position="-100 -70 -180" radius="0.25" color="#fff"></a-sphere>
+      </a-entity>
+
+      <!-- CAMERA -->
+      <a-entity position="0 25 65">
+        <a-camera></a-camera>
+      </a-entity>
+
+      <!-- SUN -->
+      <a-entity>
+        <a-sphere
+          radius="5.5"
+          color="#ff6a00"
+          emissive="#ffae00"
+          emissive-intensity="1.6"
+          animation="property: scale; to: 1.05 1.05 1.05; dur: 2000; loop: true; dir: alternate">
+        </a-sphere>
+
+        <a-text
+          value="SUN"
+          position="0 7 0"
+          align="center"
+          color="#ffd700"
+          scale="4 4 4">
+        </a-text>
+
+        <a-light type="point" color="#ffae00" intensity="3.8" distance="250"></a-light>
+      </a-entity>
+
+      <!-- MERCURY -->
+      <a-entity animation="property: rotation; to: 0 360 0; dur: 4000; easing: linear; loop: true">
+        <a-entity position="12 0 0">
+          <a-sphere radius="0.6" color="#bfbfbf"></a-sphere>
+          <a-text value="Mercury" position="0 1.3 0" align="center"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- VENUS -->
+      <a-entity animation="property: rotation; to: 0 360 0; dur: 7000; easing: linear; loop: true">
+        <a-entity position="18 0 0">
+          <a-sphere radius="0.9" color="#f4a460"></a-sphere>
+          <a-text value="Venus" position="0 1.6 0" align="center"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- EARTH -->
+      <a-entity animation="property: rotation; to: 0 360 0; dur: 10000; easing: linear; loop: true">
+        <a-entity position="24 0 0">
+          <a-sphere radius="1" color="#1e90ff"></a-sphere>
+          <a-text value="Earth" position="0 1.7 0" align="center"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- MARS -->
+      <a-entity animation="property: rotation; to: 0 360 0; dur: 13000; easing: linear; loop: true">
+        <a-entity position="30 0 0">
+          <a-sphere radius="0.8" color="#ff4500"></a-sphere>
+          <a-text value="Mars" position="0 1.5 0" align="center"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- JUPITER -->
+      <a-entity animation="property: rotation; to: 0 360 0; dur: 18000; easing: linear; loop: true">
+        <a-entity position="40 0 0">
+          <a-sphere radius="2.8" color="#d2b48c"></a-sphere>
+          <a-text value="Jupiter" position="0 3.6 0" align="center" scale="1.8 1.8 1.8"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- SATURN -->
+      <a-entity animation="property: rotation; to: 0 360 0; dur: 24000; easing: linear; loop: true">
+        <a-entity position="52 0 0">
+          <a-sphere radius="2.3" color="#deb887"></a-sphere>
+          <a-ring rotation="90 0 0" radius-inner="2.8" radius-outer="3.8" color="#c2a679"></a-ring>
+          <a-text value="Saturn" position="0 3.4 0" align="center" scale="1.8 1.8 1.8"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- URANUS -->
+      <a-entity animation="property: rotation; to: 0 360 0; dur: 30000; easing: linear; loop: true">
+        <a-entity position="64 0 0">
+          <a-sphere radius="1.8" color="#7fffd4"></a-sphere>
+          <a-text value="Uranus" position="0 2.6 0" align="center"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- NEPTUNE -->
+      <a-entity animation="property: rotation; to: 0 360 0; dur: 36000; easing: linear; loop: true">
+        <a-entity position="76 0 0">
+          <a-sphere radius="1.7" color="#4169e1"></a-sphere>
+          <a-text value="Neptune" position="0 2.5 0" align="center"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- AMBIENT LIGHT -->
+      <a-light type="ambient" intensity="0.35"></a-light>
+
+    </a-scene>
+  </body>
+</html>
